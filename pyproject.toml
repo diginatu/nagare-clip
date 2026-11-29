@@ -10,7 +10,7 @@ dependencies = [
     "PyYAML",
     "ginza",
     "ja_ginza",
-    "litellm>=1.110.1",
+    "litellm>=1.111.0",
     "opentelemetry-api",
     "opentelemetry-sdk",
     "opentelemetry-exporter-otlp",
