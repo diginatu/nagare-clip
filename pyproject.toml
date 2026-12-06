@@ -10,11 +10,11 @@ dependencies = [
     "PyYAML",
     "ginza",
     "ja_ginza",
-    "litellm>=1.110.1",
+    "litellm>=1.112.1",
     "opentelemetry-api",
     "opentelemetry-sdk",
     "opentelemetry-exporter-otlp",
-    "pydantic-settings>=2.16.3",
+    "pydantic-settings>=2.16.4",
 ]
 
 [dependency-groups]
